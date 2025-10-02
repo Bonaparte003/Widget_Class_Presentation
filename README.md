@@ -10,7 +10,6 @@ The resulting UI would be this
 
 ![image1](image1.png)
 
-with this display
 
 but thanks to our SingleScrollView Widget as shown in the code snippet
 
